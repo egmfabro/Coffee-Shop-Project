@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Coffee Shop Application</string>
+    <string name="menu">Menu Category</string>
+    <string name="item">Items</string>
+</resources>
